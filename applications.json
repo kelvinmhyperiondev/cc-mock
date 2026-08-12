@@ -1,0 +1,511 @@
+[
+  {
+    "_id": "000000000000000000000001",
+    "application": {
+      "applicationSubmissionDate": "2026-08-11T08:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-11T08:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-001",
+      "source": "",
+      "status": "Currently processing",
+      "subSource": ""
+    },
+    "campus": {
+      "id": "000000000000000000000101",
+      "name": "Online"
+    },
+    "customer": {
+      "_id": "MOCK-001",
+      "email": "test-applicant@example.com",
+      "firstName": "Test",
+      "lastName": "Applicant",
+      "phone": "202-555-0101",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": 9000.0,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": "2026-09-15T00:00:00.000Z"
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Software Engineering Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {
+      "advanceAmount": null,
+      "financeAmt": null,
+      "financeAmtTuition": null
+    },
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000002",
+    "application": {
+      "applicationSubmissionDate": "2026-08-10T09:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-10T09:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-002",
+      "source": "",
+      "status": "Application approved, pending acceptance",
+      "subSource": ""
+    },
+    "campus": {
+      "id": "000000000000000000000101",
+      "name": "Online"
+    },
+    "customer": {
+      "_id": "MOCK-002",
+      "email": "second-applicant@example.com",
+      "firstName": "Second",
+      "lastName": "Applicant",
+      "phone": "202-555-0102",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": 5000.0,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": "2026-09-15T00:00:00.000Z"
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Heightened",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Cybersecurity Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {
+      "advanceAmount": null,
+      "financeAmt": null,
+      "financeAmtTuition": null
+    },
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000003",
+    "application": {
+      "applicationSubmissionDate": "2026-08-09T10:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-09T10:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-003",
+      "source": "",
+      "status": "Application incomplete",
+      "subSource": ""
+    },
+    "campus": {
+      "id": "000000000000000000000101",
+      "name": "Online"
+    },
+    "customer": {
+      "_id": "MOCK-003",
+      "email": "third-applicant@example.com",
+      "firstName": "Third",
+      "lastName": "Applicant",
+      "phone": "202-555-0103",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": null,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": null
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Data Science Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {
+      "advanceAmount": null,
+      "financeAmt": null,
+      "financeAmtTuition": null
+    },
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000004",
+    "application": {
+      "applicationSubmissionDate": "2026-08-12T07:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-12T07:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-004",
+      "source": "",
+      "status": "Asked to re-apply with a co-borrower",
+      "subSource": ""
+    },
+    "campus": {"id": "000000000000000000000101", "name": "Online"},
+    "customer": {
+      "_id": "MOCK-004",
+      "email": "fourth-applicant@example.com",
+      "firstName": "Fourth",
+      "lastName": "Applicant",
+      "phone": "202-555-0104",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": 9000.0,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": "2026-09-15T00:00:00.000Z"
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Cybersecurity Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {"advanceAmount": null, "financeAmt": null, "financeAmtTuition": null},
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000005",
+    "application": {
+      "applicationSubmissionDate": "2026-08-08T11:00:00.000Z",
+      "autopayInitiallySetup": true,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "2026-08-08T11:10:00.000Z",
+      "lastUpdatedDate": "2026-08-12T06:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-005",
+      "source": "",
+      "status": "Application approved & accepted",
+      "subSource": ""
+    },
+    "campus": {"id": "000000000000000000000101", "name": "Online"},
+    "customer": {
+      "_id": "MOCK-005",
+      "email": "fifth-applicant@example.com",
+      "firstName": "Fifth",
+      "lastName": "Applicant",
+      "phone": "202-555-0105",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": 5000.0,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": "2026-09-15T00:00:00.000Z"
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Heightened",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Software Engineering Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {"advanceAmount": null, "financeAmt": null, "financeAmtTuition": null},
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000006",
+    "application": {
+      "applicationSubmissionDate": "2026-08-07T12:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-12T05:00:05.000Z",
+      "note": "Applicant chose not to continue.",
+      "ref": "MOCK-006",
+      "source": "",
+      "status": "Declined to proceed with loan",
+      "subSource": ""
+    },
+    "campus": {"id": "000000000000000000000101", "name": "Online"},
+    "customer": {
+      "_id": "MOCK-006",
+      "email": "sixth-applicant@example.com",
+      "firstName": "Sixth",
+      "lastName": "Applicant",
+      "phone": "202-555-0106",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": null,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": null
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Data Science Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {"advanceAmount": null, "financeAmt": null, "financeAmtTuition": null},
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000007",
+    "application": {
+      "applicationSubmissionDate": "2026-07-20T13:00:00.000Z",
+      "autopayInitiallySetup": true,
+      "hasCoBorrower": true,
+      "initialAutopaySetupDate": "2026-07-20T13:10:00.000Z",
+      "lastUpdatedDate": "2026-08-12T04:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-007",
+      "source": "",
+      "status": "Loan fully funded",
+      "subSource": ""
+    },
+    "campus": {"id": "000000000000000000000101", "name": "Online"},
+    "customer": {
+      "_id": "MOCK-007",
+      "email": "seventh-applicant@example.com",
+      "firstName": "Seventh",
+      "lastName": "Applicant",
+      "phone": "202-555-0107",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": "2026-08-12T04:00:00.000Z",
+      "advanceAmount": 9000.0,
+      "enrollmentVerified": true,
+      "estimatedFundingDate": "2026-08-12T00:00:00.000Z"
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Cybersecurity Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {"advanceAmount": null, "financeAmt": null, "financeAmtTuition": null},
+    "repayment": {
+      "amountPastDue": 0,
+      "autopayCurrentlySetup": true,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": 9850,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": 9850,
+      "principalBalance": 9850,
+      "repaymentDaysLate": 0,
+      "repaymentStatus": "Current"
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  },
+  {
+    "_id": "000000000000000000000008",
+    "application": {
+      "applicationSubmissionDate": "2026-08-12T03:00:00.000Z",
+      "autopayInitiallySetup": false,
+      "hasCoBorrower": false,
+      "initialAutopaySetupDate": "",
+      "lastUpdatedDate": "2026-08-12T03:00:05.000Z",
+      "note": "",
+      "ref": "MOCK-008",
+      "source": "",
+      "status": "Pre-approved",
+      "subSource": ""
+    },
+    "campus": {"id": "000000000000000000000101", "name": "Online"},
+    "customer": {
+      "_id": "MOCK-008",
+      "email": "eighth-applicant@example.com",
+      "firstName": "Eighth",
+      "lastName": "Applicant",
+      "phone": "202-555-0108",
+      "studentId": null
+    },
+    "funding": {
+      "actualFundingDate": null,
+      "advanceAmount": null,
+      "enrollmentVerified": false,
+      "estimatedFundingDate": null
+    },
+    "product": {
+      "financeAmt": 9850,
+      "financeAmtLivingExp": null,
+      "financeAmtTuition": 9850,
+      "name": "Mock Standard",
+      "productType": "Loan",
+      "tuitionPoolId": ""
+    },
+    "program": {
+      "endDate": "2027-03-06T12:00:00.000Z",
+      "name": "Mock Software Engineering Bootcamp",
+      "startDate": "2026-09-07T12:00:00.000Z"
+    },
+    "refund": {"advanceAmount": null, "financeAmt": null, "financeAmtTuition": null},
+    "repayment": {
+      "amountPastDue": null,
+      "autopayCurrentlySetup": null,
+      "chargeOffDate": null,
+      "chargeOffPrincipal": null,
+      "currentBalance": null,
+      "lastPaymentAmount": null,
+      "lastPaymentDate": null,
+      "originalPrincipal": null,
+      "principalBalance": null,
+      "repaymentDaysLate": null,
+      "repaymentStatus": null
+    },
+    "school": {
+      "id": "MOCK-SCHOOL-001",
+      "name": "Mock University in partnership with HyperionDev"
+    }
+  }
+]
